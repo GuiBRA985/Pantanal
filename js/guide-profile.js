@@ -225,21 +225,6 @@
         personalDomain.classList.add("hidden");
       }
 
-      const expedition =
-        document.querySelector(
-          "#profile-expedition"
-        );
-
-      expedition.href =
-        `/explorer.html?guia=${encodeURIComponent(
-          guide.slug
-        )}`;
-
-      expedition.classList.toggle(
-        "hidden",
-        !guide.expedition_leader
-      );
-
       document.querySelector("#profile-sightings").href =
         `/guias/avistamentos/?slug=${encodeURIComponent(guide.slug)}`;
 
@@ -282,6 +267,7 @@
 
     loading.classList.add("hidden");
     view.classList.remove("hidden");
+    window.PantanalOpenExpeditions.load(document.querySelector("[data-open-expeditions]"), guide.id);
   } catch (profileError) {
     console.error(profileError);
 
