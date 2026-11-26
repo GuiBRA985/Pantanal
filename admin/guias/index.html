@@ -38,6 +38,12 @@
         </select>
       </div>
       <div id="admin-list" class="admin-list"></div>
+      <section class="panel-card" aria-labelledby="admin-expeditions-title">
+        <h2 id="admin-expeditions-title">Expedições aguardando aprovação</h2>
+        <p id="admin-expeditions-status" role="status"></p>
+        <button id="admin-expeditions-refresh" class="button button-outline" type="button">Atualizar expedições</button>
+        <div id="admin-expeditions-list" class="admin-list"></div>
+      </section>
     </section>
   </main>
 
@@ -76,6 +82,7 @@
   <script src="/js/supabase-config.js"></script>
   <script src="/js/guides-common.js"></script>
   <script src="/js/admin-guides.js"></script>
+  <script src="/js/admin-expeditions.js"></script>
 </body>
 </html>
 
