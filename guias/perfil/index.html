@@ -50,6 +50,7 @@
                 </svg>
               </a>
             </div>
+            <a id="profile-expedition" class="button button-primary" href="#expedicoes-abertas">Expedições abertas</a>
             <button id="share-profile" class="button button-ghost" type="button">Compartilhar perfil</button>
           </div>
         </section>
@@ -63,18 +64,23 @@
           <div id="profile-vip-actions" class="vip-actions hidden">
             <span class="verified-badge vip-badge">★ Perfil VIP</span>
             <a id="profile-personal-domain" class="button button-outline" href="#" target="_blank" rel="noopener">Abrir site pessoal</a>
-            <a id="profile-expedition" class="button button-primary" href="#">Escolher para liderar expedição</a>
             <a id="profile-sightings" class="button sightings-button" href="#">Avistamentos</a>
           </div>
           <p class="contact-note">O contato é direto com o profissional. O Bento Pantanal não cobra comissão.</p>
         </aside>
       </div>
+      <div class="container"><section class="content-card" id="expedicoes-abertas" aria-labelledby="expedicoes-abertas-titulo" data-open-expeditions>
+  <h2 id="expedicoes-abertas-titulo">Expedições abertas</h2>
+  <p data-expedition-status role="status">Carregando expedições…</p>
+  <div class="cards" data-expedition-list></div>
+</section></div>
     </article>
   </main>
   <footer class="site-footer"><p>Bento Pantanal — Guias de quem conhece o chão que pisa.</p></footer>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.4/dist/umd/supabase.min.js"></script>
   <script src="/js/supabase-config.js"></script>
   <script src="/js/guides-common.js"></script>
+  <script src="/js/open-expeditions.js"></script>
   <script src="/js/guide-profile.js"></script>
 </body>
 </html>
